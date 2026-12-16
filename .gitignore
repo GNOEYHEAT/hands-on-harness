@@ -1,0 +1,7 @@
+# 중간 산출물과 생성된 강의 저장소(각각 독립된 Git 저장소다)
+_workspace/
+lectures/
+
+__pycache__/
+*.pyc
+.venv/

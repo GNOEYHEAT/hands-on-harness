@@ -1,0 +1,21 @@
+{
+  "meta": { "title": "예시 강의", "author": "강사 이름", "date": "2026-01-01" },
+  "slides": [
+    { "layout": "title", "title": "예시 강의 제목", "subtitle": "부제 한 줄", "author": "강사 이름", "date": "2026-01-01", "notes": "인사와 강의 소개." },
+    { "layout": "agenda", "title": "오늘 다룰 내용", "items": [ { "title": "모듈 1 제목", "minutes": 30 }, { "title": "모듈 2 제목", "minutes": 40 } ], "notes": "전체 흐름 안내." },
+    { "layout": "section", "module": "M1", "number": 1, "title": "모듈 1 제목", "subtitle": "이 모듈을 마치면 할 수 있는 일" },
+    { "layout": "bullets", "module": "M1", "title": "핵심 개념", "lead": "한 줄 요약 문장", "bullets": [ "첫 번째 요점", { "text": "두 번째 요점", "sub": [ "보충 설명" ] } ], "callout": "꼭 기억할 한 문장", "notes": "설명할 내용." },
+    { "layout": "flow", "module": "M1", "title": "처리 흐름", "steps": [ { "label": "입력", "desc": "무엇을 받는가" }, { "label": "처리", "desc": "무엇을 하는가", "emphasis": true }, { "label": "출력", "desc": "무엇이 나오는가" } ], "caption": "흐름에서 주목할 점", "notes": "단계별 설명." },
+    { "layout": "graph", "module": "M1", "title": "구성도", "nodes": [ { "id": "client", "label": "클라이언트", "col": 0, "row": 0.5 }, { "id": "api", "label": "API 서버", "col": 1, "row": 0.5, "kind": "primary" }, { "id": "db", "label": "DB", "col": 2, "row": 0, "shape": "db" }, { "id": "cache", "label": "캐시", "col": 2, "row": 1, "kind": "muted" } ], "edges": [ { "from": "client", "to": "api", "label": "HTTP" }, { "from": "api", "to": "db" }, { "from": "api", "to": "cache", "dashed": true } ], "groups": [ { "label": "백엔드", "col0": 1, "row0": 0, "col1": 2, "row1": 1 } ], "notes": "구성 요소 설명." },
+    { "layout": "layers", "module": "M1", "title": "계층 구조", "layers": [ { "label": "표현", "items": [ "웹", "모바일" ] }, { "label": "서비스", "items": [ "인증", "주문", "결제" ], "color": "secondary" }, { "label": "데이터", "items": [ "RDB", "오브젝트 스토리지" ] } ], "notes": "계층별 역할." },
+    { "layout": "cycle", "module": "M1", "title": "반복 주기", "steps": [ "계획", "실행", "관찰", "개선" ], "center": "루프", "notes": "반복되는 이유." },
+    { "layout": "timeline", "module": "M1", "title": "진행 순서", "events": [ { "label": "1주", "desc": "기초" }, { "label": "2주", "desc": "심화" }, { "label": "3주", "desc": "프로젝트" } ], "notes": "일정 설명." },
+    { "layout": "two_column", "module": "M1", "title": "두 방식 비교", "left": { "heading": "방식 A", "bullets": [ "장점", "단점" ] }, "right": { "heading": "방식 B", "bullets": [ "장점", "단점" ] }, "notes": "언제 무엇을 고르는가." },
+    { "layout": "cards", "module": "M1", "title": "세 가지 원칙", "cards": [ { "title": "원칙 1", "body": "설명" }, { "title": "원칙 2", "body": "설명" }, { "title": "원칙 3", "body": "설명" } ], "notes": "원칙별 설명." },
+    { "layout": "table", "module": "M1", "title": "옵션 정리", "columns": [ "옵션", "기본값", "설명" ], "widths": [ 2, 1, 4 ], "rows": [ [ "--port", "8000", "서버 포트" ], [ "--debug", "false", "디버그 출력" ] ], "notes": "자주 쓰는 옵션." },
+    { "layout": "code", "module": "M1", "title": "핵심 코드", "source": { "path": "labs/01-example/main.py", "start": 1, "end": 12 }, "highlight": [ 3 ], "explain": [ "3행: 여기서 핵심 동작이 일어난다" ], "notes": "source를 쓰면 저장소 파일에서 그대로 읽는다. 저장소에 없는 설명용 코드만 code 필드에 직접 쓰고 illustrative: true를 붙인다." },
+    { "layout": "handson", "module": "M1", "lab_id": "L1", "title": "실습 1: 제목", "minutes": 15, "path": "labs/01-example", "goal": "이 실습으로 확인할 것", "steps": [ "첫 단계", "둘째 단계" ], "command": [ "python labs/01-example/main.py" ], "expected": "Hello, lab!", "notes": "막히기 쉬운 지점 안내." },
+    { "layout": "statement", "module": "M1", "text": "기억할 한 문장", "caption": "보충 한 줄", "notes": "강조." },
+    { "layout": "closing", "title": "수고하셨습니다", "subtitle": "질문과 다음 단계" }
+  ]
+}

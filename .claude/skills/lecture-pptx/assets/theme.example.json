@@ -1,0 +1,35 @@
+{
+  "_comment": "theme.json 형식 예시다. 값은 DESIGN.md에서 뽑아 채운다. 이 파일의 값을 그대로 쓰는 것은 DESIGN.md가 없고 사용자가 기본 테마 사용에 동의했을 때뿐이다.",
+  "slide": { "width_in": 13.333, "height_in": 7.5, "margin_in": 0.6 },
+  "colors": {
+    "background": "#FFFFFF",
+    "surface": "#F4F6FA",
+    "text": "#1B2330",
+    "muted": "#5E6B7D",
+    "primary": "#1F4FD8",
+    "secondary": "#0E8F7E",
+    "accent": "#E8590C",
+    "border": "#D5DBE5",
+    "on_primary": "#FFFFFF",
+    "code_bg": "#161B26",
+    "code_text": "#E6EAF2"
+  },
+  "palette": {},
+  "fonts": { "heading": "맑은 고딕", "body": "맑은 고딕", "mono": "Consolas" },
+  "sizes": { "title": 40, "section": 44, "heading": 28, "subheading": 20, "body": 18, "small": 14, "caption": 12, "code": 14, "min": 11 },
+  "style": {
+    "corner_radius_in": 0.08,
+    "line_width_pt": 1.25,
+    "title_accent": "bar-left",
+    "section_background": "primary",
+    "title_background": "background",
+    "line_spacing": 1.2
+  },
+  "footer": { "text": "", "page_number": true },
+  "logo": null,
+  "sources": {
+    "colors.primary": "DESIGN.md의 어느 문장·표에서 이 값을 가져왔는지 적는다",
+    "fonts.heading": "예: '## Typography' 절의 'Headings: Pretendard Bold'",
+    "_assumed": ["DESIGN.md에 없어서 추정한 토큰 이름을 여기에 나열한다"]
+  }
+}
